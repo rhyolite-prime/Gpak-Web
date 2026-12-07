@@ -13,7 +13,7 @@
     <header class="site-header">
       <div class="container header-inner">
         <NuxtLink to="/" class="brand" aria-label="G-PAK Limited home" @click="closeMenu">
-          <img src="/images/PHOTO-2025-04-23-19-12-494.jpg" alt="G-PAK LTD." />
+          <img src="/images/logo.jpg" alt="G-PAK LTD." />
         </NuxtLink>
         <nav class="main-nav" :class="{ 'nav-open': menuOpen }" aria-label="Main navigation">
           <NuxtLink to="/" @click="closeMenu">Home</NuxtLink>
