@@ -18,6 +18,12 @@ export default defineNuxtConfig({
     }
   },
   devtools: { enabled: true },
+  vite: {
+    server: {
+      // Allow the hosted preview/sandbox domains used for demos.
+      allowedHosts: ['.e2b.app', '.arena.ai']
+    }
+  },
   runtimeConfig: {
     public: {
         proxyApiBaseURL: "https://gpak-api.rhyoliteprime.com/api/services/app/",

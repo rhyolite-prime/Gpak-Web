@@ -135,3 +135,47 @@ export interface Signatory {
     signatureImageUrl: string;
     
 }
+/* ---------------------------------------------------------------- *
+ * Purchase order
+ * ---------------------------------------------------------------- */
+
+export interface PurchaseOrderParty {
+    name: string;
+    contactPerson: string;
+    contactPhone?: string;
+    address: string;
+    email: string;
+}
+
+export interface PurchaseOrderItem {
+    itemNumber: string;
+    description: string;
+    quantity: number;
+    unitPrice: number;
+}
+
+export interface PurchaseOrderApproval {
+    approved: boolean;
+    approvedBy: string | null;
+    approvedAt: string | null;
+}
+
+export interface PurchaseOrder {
+    id: string;
+    poNumber: string;
+    status: string;
+    date: string;
+    deadline: string;
+    paymentTerms: string;
+    /** Combined NHIL / GETF / VAT percentage applied to the line subtotal. */
+    taxRate: number;
+    customer: PurchaseOrderParty;
+    supplier: PurchaseOrderParty;
+    items: PurchaseOrderItem[];
+    customerApproval: PurchaseOrderApproval;
+}
+
+export interface ApprovePurchaseOrderRequest {
+    id: string;
+    customerName: string;
+}
