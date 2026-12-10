@@ -7,7 +7,8 @@
     "dev": "nuxt dev --port 5008",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "@vuelidate/core": "^2.0.3",

@@ -1,0 +1,48 @@
+{
+  "id": "3f1c9b6e-7a4d-4c2b-9a11-8e2d5f6c0b74",
+  "poNumber": "PO-2026-0148",
+  "status": "Awaiting Customer Approval",
+  "date": "2026-12-10",
+  "deadline": "2026-12-24",
+  "paymentTerms": "50% deposit on order confirmation; balance on delivery.",
+  "taxRate": 20,
+  "customer": {
+    "name": "",
+    "contactPerson": "Ama Boateng",
+    "contactPhone": "+233 244 118 902",
+    "address": "12 Ring Road Central, Accra",
+    "email": "ama.boateng@example.com"
+  },
+  "supplier": {
+    "name": "G-Pak Limited",
+    "contactPerson": "+233 302 684 000",
+    "contactPhone": "",
+    "address": "No. 3 Graphic Road, P.O. Box GP 742, Accra",
+    "email": "gpak@graphic.com.gh"
+  },
+  "items": [
+    {
+      "itemNumber": "01",
+      "description": "A5 perfect-bound notebooks — 80pp, 80gsm bond text, 300gsm laminated cover, 4 colour throughout.",
+      "quantity": 500,
+      "unitPrice": 18.5
+    },
+    {
+      "itemNumber": "02",
+      "description": "Custom printed kraft packaging boxes — 220 × 160 × 90mm, die-cut, 1 colour print.",
+      "quantity": 250,
+      "unitPrice": 24.75
+    },
+    {
+      "itemNumber": "03",
+      "description": "A3 posters — 150gsm gloss art paper, full colour, single sided.",
+      "quantity": 100,
+      "unitPrice": 32
+    }
+  ],
+  "customerApproval": {
+    "approved": false,
+    "approvedBy": null,
+    "approvedAt": null
+  }
+}
