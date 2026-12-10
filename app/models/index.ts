@@ -41,18 +41,27 @@ export interface RawMaterial {
     name: string; 
 }
 
+export interface FinishingOptionsPayload {
+    binding: string;
+    additionalOptions: string[];
+    surfaceFinish: string;
+}
+
 export interface JobRequestDetail {
-    jobNames: string;
-    serviceCategoryId: string;
+    jobName: string;
     size: string;
     customSize?: string;
     quantity: number;
     pages: number;
     paperInside: string;
     paperCover: string;
+    paperInsideRawMaterialId: string;
+    paperCoverRawMaterialId: string;
+    paperInsideVariant: string;
+    paperCoverVariant: string;
     noOfColoursText: number;
     noOfColoursCover: number;
-    finishingOptions: string[];
+    finishingOptions: FinishingOptionsPayload;
     otherInstructions: string;
 }
 
@@ -65,6 +74,7 @@ export interface OrderRequest {
     date?: string;
     noOfJobs: number;
     jobRequests: JobRequestDetail[];
+    uploadFiles: File[];
 }
 
 

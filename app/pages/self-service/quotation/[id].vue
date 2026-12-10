@@ -228,7 +228,7 @@ const currentDate = computed(() => {
 });
 
 const nhilTaxRate = computed(() => {
-  if (!(quotation.value as any)?.taxes) return 6;
+  if (!(quotation.value as any)?.taxes) return 5;
   const tax = (quotation.value as any).taxes.find((t: any) => t.taxName.includes('NHIL') || t.taxName.includes('GETFUND') || t.taxName.includes('COVID'));
   return tax ? tax.rate : 6;
 });
